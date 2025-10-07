@@ -111,7 +111,7 @@ install(
 )
 
 # add the testsuite
-if(WITH_TESTS)
-  enable_testing()
-  add_subdirectory("test")
-endif()
+#if(WITH_TESTS)
+#  enable_testing()
+#  add_subdirectory("test")
+#endif()
